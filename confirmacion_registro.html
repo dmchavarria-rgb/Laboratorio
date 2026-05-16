@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmación de Registro</title>
+</head>
+<body style="text-align:center; background-color:#f3e5f5; font-family: Arial, sans-serif;">
+
+    <h2>Confirmación de Registro</h2>
+
+    <?php
+    // Guardamos los datos enviados desde el formulario
+    $nombre = $_POST['nombre: Dayana'];
+    $correo = $_POST['correo: dayana@gmail.com'];
+    $asunto = $_POST['asunto: consulta];
+    ?>
+
+    <p>Nombre: <strong><?php echo $nombre; ?></strong></p>
+    <p>Correo: <strong><?php echo $correo; ?></strong></p>
+    <p>Asunto: <strong><?php echo $asunto; ?></strong></p>
+
+    <br>
+    <a href="Formulario.html">Volver a la página principal</a>
+
+</body>
+</html>
